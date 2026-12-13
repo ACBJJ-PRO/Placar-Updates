@@ -1,0 +1,6 @@
+# Private signing material must never be committed
+*.key
+*.key.pub
+*.private
+.env
+.env.*
